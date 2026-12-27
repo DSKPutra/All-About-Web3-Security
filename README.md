@@ -1,7 +1,35 @@
 # All About Web3 Security ![awesome](https://awesome.re/badge.svg)
 ![](/image/banner.jpg)
----
-A curated list of web3 Security materials and resources For Pentesters and Bug Hunters.
+
+**A curated, open collection of Web3 security learning resources** — vulnerable
+CTFs, smart-contract vulnerability mind maps, auditor roadmaps, security tools,
+bug-bounty platforms, newsletters, conference talks, Solidity learning paths,
+audit-report archives, and certifications. Built for pentesters, bug hunters,
+smart-contract auditors, and anyone learning blockchain security.
+
+Maintained by **Dea Saka Kurnia Putra** ([@DSKPutra](https://github.com/DSKPutra)) ·
+[PutraTalks](https://putratalks.vercel.app) ·
+[BelajarBlockchain.com](https://belajarblockchain.com) ·
+[MuseSkill.id](https://museskill.id)
+
+> ⭐ If this collection helps your Web3 security learning, consider starring
+> the repo so other learners can find it too.
+
+## Contents
+
+- [Vulnerable Web3 CTFs](#vulnerable-web3-ctfs)
+- [Common Vulnerabilities in Smart Contracts MindMap](#common-vulnerabilities-in-smart-contracts-mindmap)
+- [How to Become a Smart Contract Auditor](#how-to-become-a-smart-contract-auditor)
+- [Web3 Security Tools](#web3-security-tools)
+- [Web3 Blogs and Postmortem Reports](#web3-blogs-and-postmortem-reports)
+- [Crypto Bug Bounty Platforms](#crypto-bug-bounty-platforms)
+- [Web3 Security Newsletter](#web3-security-newsletter)
+- [Complete Collection of Hacks, Trends, Resources](#complete-collection-of-hacks-trends-resources)
+- [Web3 Security Conference Talks and Videos](#web3-security-conference-talks-and-videos)
+- [Resources to Learn Solidity](#resources-to-learn-solidity)
+- [Smart Contract Security Audit Reports](#smart-contract-security-audit-reports)
+- [Smart Contract Security Certifications](#smart-contract-security-certifications)
+
 ---
 
 # Vulnerable Web3 CTFs
@@ -114,4 +142,8 @@ Use the coupon code **100-OFF** to get 100% discount
 // To be updated!
 // RoadMap to be added
 
-A star to the repo would be fantastic
+---
+
+⭐ Found this useful? Star the repo to help other Web3 security learners discover it. Contributions and resource suggestions are welcome via issues and pull requests.
+
+Maintained by Dea Saka Kurnia Putra.
