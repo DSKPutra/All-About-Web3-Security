@@ -72,6 +72,7 @@ Check Remix Ethereum project here: https://remix-project.org/
 - [BlockSec](https://blocksecteam.medium.com/)
 - [CertiK](https://www.certik.com/resources/blog)
 - [mouse-run](https://mouse-run.beehiiv.com)
+- [DeFi Due Diligence](https://defi-due-diligence.com/)
 
 # Crypto Bug Bounty Platforms
 - [Immunefi](https://immunefi.com/)
