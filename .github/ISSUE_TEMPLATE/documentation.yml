@@ -1,0 +1,41 @@
+name: Documentation
+about: Report incorrect, outdated, or missing documentation in All-About-Web3-Security
+title: "[Docs] "
+labels: ["documentation"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for improving the documentation. For an unpatched
+        vulnerability, do not use this form: report privately through
+        GitHub Security Advisories for this repository.
+  - type: input
+    id: location
+    attributes:
+      label: Page, file, or section
+      description: Exact location of the problem, with a link if possible.
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: What is wrong or missing?
+      description: Quote the current text where relevant.
+    validations:
+      required: true
+  - type: textarea
+    id: correction
+    attributes:
+      label: Suggested correction
+      description: Include primary sources for security or factual claims.
+    validations:
+      required: false
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Before submitting
+      options:
+        - label: I removed credentials, personal data, and third-party data.
+          required: true
+        - label: This is defensive, educational material only.
+          required: true
