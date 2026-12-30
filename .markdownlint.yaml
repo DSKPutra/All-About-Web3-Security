@@ -1,0 +1,10 @@
+# Markdown lint configuration for All-About-Web3-Security.
+# Documentation here is long-form educational material with wide tables and
+# reference lists, so line-length and inline-HTML rules are relaxed while
+# structural rules stay on.
+default: true
+MD013: false # line length: tables and URLs run long
+MD033: false # inline HTML: badges, centred headers, collapsible sections
+MD041: false # first line heading: some files start with a banner/badge
+MD024:
+  siblings_only: true # duplicate headings allowed in different sections
